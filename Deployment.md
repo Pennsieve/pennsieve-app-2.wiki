@@ -5,7 +5,7 @@ The app is hosted on [S3](https://aws.amazon.com/s3/), and distributed by [Cloud
 ## Preparing a Release Branch
 
 * Checkout the `main` branch
-* [Generate the CHANGELOG.md file](https://github.com/Blackfynn/blackfynn-app/wiki/CHANGELOG#generate-file)
+* [Generate the CHANGELOG.md file](https://github.com/Pennsieve/pennsieve-app/wiki/CHANGELOG#generate-file)
 
 ## Test
 
