@@ -28,10 +28,11 @@ Changelog commit messages shouldn't be used when developing off a feature branch
 
 ## Generate File
 
-The `CHANGELOG.md` file is dynamically prepended to for each release. To edit the `CHANGELOG.md` file:
+The `CHANGELOG.md` file is dynamically generated for each release. To generate the `CHANGELOG.md` file:
 * open a terminal
 * `cd` into the root of the app
 * check out the `DEVELOPMENT` branch
+* delete the existing `CHANGELOG.md` file
 * run one of the following commands:
   * ```yarn release:major``` (breaking changes/entire new features, ie, projects)
   * ```yarn release:minor``` (minor feature enhancements, ie, shield tasks)
