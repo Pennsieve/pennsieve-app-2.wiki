@@ -20,22 +20,22 @@ Where type is one of the following:
 * `style`
 * `test`
 
-And `category` can be anything of your choice. If you use a `type` not found in the list (but it still follows the same format of the message), it'll be grouped under `other`. We would only have to use this format on one commit prior to merging the feature branch to `DEVELOPMENT`.
+And `category` can be anything of your choice. If you use a `type` not found in the list (but it still follows the same format of the message), it'll be grouped under `other`. We would only have to use this format on one commit prior to merging the feature branch to `main`.
 
 ## Feature Branches
 
-Changelog commit messages shouldn't be used when developing off a feature branch. To ensure only one entry is in the changelog for the feature, a changelog commit message should be added when the feature branch is being merged into `DEVELOPMENT`.
+Changelog commit messages shouldn't be used when developing off a feature branch. To ensure only one entry is in the changelog for the feature, a changelog commit message should be added when the feature branch is being merged into `main`.
 
 ## Generate File
 
 The `CHANGELOG.md` file is dynamically generated for each release. To generate the `CHANGELOG.md` file:
 * open a terminal
 * `cd` into the root of the app
-* check out the `DEVELOPMENT` branch
+* check out the `main` branch
 * delete the existing `CHANGELOG.md` file
 * run one of the following commands:
   * ```yarn release:major``` (breaking changes/entire new features, ie, projects)
   * ```yarn release:minor``` (minor feature enhancements, ie, shield tasks)
   * ```yarn release:patch``` (bug fixes)
 * `yarn version --new-version=<version> && git push origin && git push origin --tags`
-* After this is done, create a PR from `DEVELOPMENT` to master with the Release version as the title and the CHANGELOG details in the description. Once the PR is approved and merged, the changes will be released to prod.
+* After this is done, create a PR from `main` to `prod` with the Release version as the title and the CHANGELOG details in the description. Once the PR is approved and merged, the changes will be released to prod.
